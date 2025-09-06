@@ -1,0 +1,67 @@
+{
+  "_comment": "Màn hình setting",
+  "title_setting_screen": "Cài đặt",
+  "notifications": "Thông báo học từ vựng",
+  "enable_notifications": "Bậc/tắt thông báo",
+  "reminder_time": "Thời gian nhắc nhở",
+  "language": "Ngôn ngữ",
+  "select_language": "Chọn ngôn ngữ",
+  "english": "Tiếng Anh",
+  "vietnamese": "Tiếng Việt",
+  "save_button": "Lưu",
+  "settings_saved": "Đã lưu cài đặt",
+  "select_time": "Chọn thời gian",
+  "notification_title": "Nhắc nhở từ vựng",
+  "onboarding_page_title_page1": "Chào mừng bạn đến với Mochi App",
+  "onboarding_page_content_page1": "Chào mừng bạn đến với ứng dụng học tiếng Anh theo chủ đề! Khám phá thế giới từ vựng phong phú và nâng cao trình độ tiếng Anh của bạn một cách dễ dàng.",
+  "onboarding_page_title_page2": "Chọn ngôn ngữ",
+  "onboarding_page_content_page2": "Hãy chọn ngôn ngữ mà bạn đang sử dụng",
+  "skip_button": "Bỏ qua",
+  "back_button": "Trở lại",
+  "next_button": "Tiếp tục",
+  "get_started_button": "Bắt đầu",
+
+  "no_sound_available_for_this_word": "Không có âm thanh nào có sẵn cho từ này",
+  "error_playing_sound": "Lỗi phát âm thanh",
+  "search_title_screen": "Tìm kiếm từ vựng",
+  "error_loading_vocabulary_data": "Lỗi tải dữ liệu từ vựng",
+  "search_placeholder": "Tìm kiếm ...",
+  "search_for_a_word": "Hãy tìm kiếm một từ đi",
+  "word_not_found": "Không tìm thấy từ",
+  "phonetic": "Phiên âm",
+  "meaning": "Nghĩa",
+  "example": "Ví dụ",
+  "level": "Cấp độ",
+  "type": "Loại từ",
+  "image_not_found": "Không tìm thấy ảnh",
+
+  "bottom_navigator_bar_label_search": "Tìm kiếm",
+  "bottom_navigator_bar_label_learn": "Học tập",
+  "bottom_navigator_bar_label_review": "Ôn tập",
+  "bottom_navigator_bar_label_history": "Lịch sử",
+  "bottom_navigator_bar_label_settings": "Cài đặt",
+
+  "preview_screen_label": "Ôn tập từ vựng",
+  "word": "từ",
+  "number_of_words_to_review": "Số lượng từ muốn ôn tập",
+  "you_have_learned": "Bạn đã học",
+  "review_now_to_remember_longer!": "Hãy ôn tập ngay để nhớ lâu hơn nhé!",
+  "review_now_button": "Ôn tập ngay",
+
+  "learning_history": "Lịch sử học tập",
+  "you_have_not_had_any_review_yet": "Bạn chưa có lần ôn tập nào.",
+
+  "fill_in_the_word": "Điền từ",
+  "enter": "Nhập",
+  "character": "ký tự",
+  "check_button": "Kiểm tra",
+
+  "listen_and_choose_the_meaning_of_the_word": "Nghe và chọn nghĩa của từ",
+
+  "please_enter_answer": "Please enter answer",
+  "fill_in_the_word_you_hear": "Điền từ bạn nghe được",
+  "enter_the_word_you_hear": "Nhập tự bạn nghe được",
+
+  "answer_question": "TRẢ LỜI CÂU HỎI"
+
+}

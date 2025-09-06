@@ -1,0 +1,1756 @@
+[
+  {
+    "topic": "Education",
+    "meaning": "học tập",
+    "image": "assets/images/education.jpg",
+    "words": [
+      {
+        "word": "curriculum",
+        "meaning": "chương trình giảng dạy",
+        "phonetic": "/kəˈrɪkjələm/",
+        "example": "The school updated its curriculum.",
+        "image": "assets/images/curriculum.jpg",
+        "sound": "assets/sounds/curriculum.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+        {
+          "question": "What is a curriculum?",
+          "options": ["A kind of book", "A list of subjects taught in school", "A classroom rule", "A lunch menu"],
+          "answer": "A list of subjects taught in school"
+        }
+      },
+      {
+        "word": "assessment",
+        "meaning": "sự đánh giá",
+        "phonetic": "/əˈsesmənt/",
+        "example": "The assessment was challenging.",
+        "image": "assets/images/assessment.jpg",
+        "sound": "assets/sounds/assessment.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz": {
+          "question":  "What is an assessment?",
+          "options": ["A holiday", "A test or evaluation", "A kind of sport", "A computer game"],
+          "answer": "A test or evaluation"
+        }
+      },
+      {
+        "word": "pedagogy",
+        "meaning": "phương pháp giảng dạy",
+        "phonetic": "/ˈpedəɡɒdʒi/",
+        "example": "Her pedagogy engages students.",
+        "image": "assets/images/pedagogy.jpg",
+        "sound": "assets/sounds/pedagogy.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is pedagogy?",
+          "options": ["A style of clothing", "The method of teaching", "A school holiday", " A type of chair"],
+          "answer": "The method of teaching"
+        }
+      },
+      {
+        "word": "syllabus",
+        "meaning": "đề cương môn học",
+        "phonetic": "/ˈsɪləbəs/",
+        "example": "The syllabus covers key topics.",
+        "image": "assets/images/syllabus.jpg",
+        "sound": "assets/sounds/syllabus.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is a syllabus?",
+          "options": ["A lunch plan", "A list of what you will learn in class", "A music playlist", "A math tool"],
+          "answer": "A list of what you will learn in class"
+        }
+      },
+      {
+        "word": "literacy",
+        "meaning": "khả năng đọc viết",
+        "phonetic": "/ˈlɪtərəsi/",
+        "example": "Literacy rates are improving.",
+        "image": "assets/images/literacy.jpg",
+        "sound": "assets/sounds/literacy.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is literacy?",
+          "options": ["The ability to read and write", "A type of music", "A computer game", "A sport"],
+          "answer": "The ability to read and write"
+        }
+      },
+      {
+        "word": "tutor",
+        "meaning": "gia sư",
+        "phonetic": "/ˈtjuːtər/",
+        "example": "She hired a tutor.",
+        "image": "assets/images/tutor.jpg",
+        "sound": "assets/sounds/tutor.mp3",
+        "level":"B1",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is a tutor?",
+          "options": ["A food dish", " A game player", "A person who helps you learn", "A kind of phone"],
+          "answer": "A person who helps you learn"
+        }
+      },
+      {
+        "word": "seminar",
+        "meaning": "hội thảo",
+        "phonetic": "/ˈsemɪnɑːr/",
+        "example": "The seminar was informative.",
+        "image": "assets/images/seminar.jpg",
+        "sound": "assets/sounds/seminar.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is a seminar?",
+          "options": ["A large meal", "A school bus", "A game show", "A small class or meeting to learn something"],
+          "answer": "A small class or meeting to learn something"
+        }
+      },
+      {
+        "word": "scholarship",
+        "meaning": "học bổng",
+        "phonetic": "/ˈskɒlərʃɪp/",
+        "example": "He won a scholarship.",
+        "image": "assets/images/scholarship.jpg",
+        "sound": "assets/sounds/scholarship.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz": {
+          "question": " What is a scholarship?",
+          "options": ["Money to help pay for school", "A kind of sport", "A lunch ticket", "A test score"],
+          "answer": "Money to help pay for school"
+        }
+      },
+      {
+        "word": "enrollment",
+        "meaning": "sự đăng ký học",
+        "phonetic": "/ɪnˈrəʊlmənt/",
+        "example": "Enrollment increased this year.",
+        "image": "assets/images/enrollment.jpg",
+        "sound": "assets/sounds/enrollment.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is enrollment??",
+          "options": ["Signing up for a class or school", "Finishing school", "Cleaning the classroom", "Teaching otherst"],
+          "answer": "Signing up for a class or school"
+        }
+      },
+      {
+        "word": "faculty",
+        "meaning": "khoa, giảng viên",
+        "phonetic": "/ˈfækəlti/",
+        "example": "The faculty is experienced.",
+        "image": "assets/images/faculty.jpg",
+        "sound": "assets/sounds/faculty.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz": {
+          "question": "What is a faculty?",
+          "options": ["A school subject", "A group of teachers", "A playground", "A type of test"],
+          "answer": "A group of teachers"
+        }
+      }
+    ]
+  },
+  {
+    "topic": "The environment",
+    "meaning": "môi trường",
+    "image": "assets/images/environment.jpg",
+    "words": [
+      {
+        "word": "ecosystem",
+        "meaning": "hệ sinh thái",
+        "phonetic": "/ˈiːkəʊsɪstəm/",
+        "example": "The ecosystem is fragile.",
+        "image": "assets/images/ecosystem.jpg",
+        "sound": "assets/sounds/ecosystem.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an ecosystem?",
+            "options": ["A book", "A type of test", "A group of living things and their environment", "A machine"],
+            "answer": "A group of living things and their environment"
+          }
+
+      },
+      {
+        "word": "sustainability",
+        "meaning": "sự bền vững",
+        "phonetic": "/səˌsteɪnəˈbɪlɪti/",
+        "example": "Sustainability is crucial now.",
+        "image": "assets/images/sustainability.jpg",
+        "sound": "assets/sounds/sustainability.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is sustainability?",
+            "options": ["Throwing things away", "Eating fast food", "Making things last a long time without harm", "Using too much energy"],
+            "answer": "Making things last a long time without harm"
+          }
+
+      },
+      {
+        "word": "pollution",
+        "meaning": "ô nhiễm",
+        "phonetic": "/pəˈluːʃn/",
+        "example": "Pollution affects health.",
+        "image": "assets/images/pollution.jpg",
+        "sound": "assets/sounds/pollution.mp3",
+        "level":"A2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is pollution?",
+            "options": ["Clean air", "New clothes", "Planting flowers", "Dirty things in the environment"],
+            "answer": "Dirty things in the environmen"
+          }
+
+      },
+      {
+        "word": "biodiversity",
+        "meaning": "đa dạng sinh học",
+        "phonetic": "/ˌbaɪəʊdaɪˈvɜːsɪti/",
+        "example": "Biodiversity is declining.",
+        "image": "assets/images/biodiversity.jpg",
+        "sound": "assets/sounds/biodiversity.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is biodiversity?",
+            "options": ["The number of people in a city", "The variety of life in nature", "A kind of pollution", " A new phone app"],
+            "answer": "The variety of life in nature"
+          }
+
+      },
+      {
+        "word": "conservation",
+        "meaning": "sự bảo tồn",
+        "phonetic": "/ˌkɒnsəˈveɪʃn/",
+        "example": "Conservation efforts are ongoing.",
+        "image": "assets/images/conservation.jpg",
+        "sound": "assets/sounds/conservation.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a conversation?",
+            "options": ["A quiet moment", "Talking between people", "A math problem", "A place to sit"],
+            "answer": "Talking between people"
+          }
+
+      },
+      {
+        "word": "deforestation",
+        "meaning": "phá rừng",
+        "phonetic": "/diːˌfɒrɪˈsteɪʃn/",
+        "example": "Deforestation harms wildlife.",
+        "image": "assets/images/deforestation.jpg",
+        "sound": "assets/sounds/deforestation.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is deforestation?",
+            "options": ["Planting flowers ", "Cleaning the ocean", "Feeding animals", "Cutting down trees"],
+            "answer": "Cutting down trees"
+          }
+
+      },
+      {
+        "word": "renewable",
+        "meaning": "có thể tái tạo",
+        "phonetic": "/rɪˈnjuːəbl/",
+        "example": "Renewable energy is vital.",
+        "image": "assets/images/renewable.jpg",
+        "sound":"assets/sounds/renewable.mp3",
+        "level":"B1",
+        "wordType": "adjective",
+        "quiz":
+          {
+            "question": "What does renewable mean?",
+            "options": ["Can be used only once", "Can be used again and again", "Is made of plastic", "Is not safe"],
+            "answer": "Can be used again and again"
+          }
+
+      },
+      {
+        "word": "emission",
+        "meaning": "khí thải",
+        "phonetic": "/ɪˈmɪʃn/",
+        "example": "Emissions must be reduced.",
+        "image": "assets/images/emission.jpg",
+        "sound":"assets/sounds/emission.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What does emission mean?",
+            "options": ["Planting a garden", "Sending out gas or smoke", "Taking a photo", "Building a house"],
+            "answer": "Sending out gas or smoke"
+          }
+
+      },
+      {
+        "word": "recycling",
+        "meaning": "tái chế",
+        "phonetic": "/ˌriːˈsaɪklɪŋ/",
+        "example": "Recycling saves resources.",
+        "image": "assets/images/recycling.jpg",
+        "sound":"assets/sounds/recycling.mp3",
+        "level":"A2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is recycling?",
+            "options": ["Throwing trash away", "Buying new things", "Using things again in a new way", "Making toys"],
+            "answer": "Using things again in a new way"
+          }
+
+      },
+      {
+        "word": "climate",
+        "meaning": "khí hậu",
+        "phonetic": "/ˈklaɪmət/",
+        "example": "Climate change is real.",
+        "image": "assets/images/climate.jpg",
+        "sound":"assets/sounds/climate.mp3",
+        "level":"A2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is climate?",
+            "options": ["A school subject", "The weather in a place over time", "A type of cloud", "A TV show"],
+            "answer": "The weather in a place over time"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Technology",
+    "meaning": "Công nghệ",
+    "image": "assets/images/technology.jpg",
+    "words": [
+      {
+        "word": "innovation",
+        "meaning": "sự đổi mới",
+        "phonetic": "/ˌɪnəˈveɪʃn/",
+        "example": "Innovation drives progress.",
+        "image": "assets/images/innovation.jpg",
+        "sound":"assets/sounds/innovation.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is innovation?",
+            "options": ["A type of plant", "A new idea or invention", "A kind of car", "A sports game"],
+            "answer": "a large animal with trunk"
+          }
+
+      },
+      {
+        "word": "automation",
+        "meaning": "tự động hóa",
+        "phonetic": "/ˌɔːtəˈmeɪʃn/",
+        "example": "Automation improves efficiency.",
+        "image": "assets/images/automation.jpg",
+        "sound":"assets/sounds/automation.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What does automation mean?",
+            "options": ["Doing things by hand", "Doing nothing", "Using machines to do work", "Teaching in a classroom"],
+            "answer": "Using machines to do work"
+          }
+
+      },
+      {
+        "word": "algorithm",
+        "meaning": "thuật toán",
+        "phonetic": "/ˈælɡərɪðəm/",
+        "example": "The algorithm optimizes results.",
+        "image": "assets/images/algorithm.jpg",
+        "sound":"assets/sounds/algorithm.mp3",
+        "level":"C2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an algorithm?",
+            "options": ["a type of food", "A set of steps to solve a problem", "A musical instrument", "A kind of animal"],
+            "answer": "A set of steps to solve a problem"
+          }
+
+      },
+      {
+        "word": "cybersecurity",
+        "meaning": "an ninh mạng",
+        "phonetic": "/ˌsaɪbərsɪˈkjʊərɪti/",
+        "example": "Cybersecurity is essential.",
+        "image": "assets/images/cybersecurity.jpg",
+        "sound":"assets/sounds/cybersecurity.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What does cybersecurity mean?",
+            "options": ["Protecting computers and data", "Making food at home", "Playing online games", "Cleaning the school"],
+            "answer": "Protecting computers and data"
+          }
+
+      },
+      {
+        "word": "bandwidth",
+        "meaning": "băng thông",
+        "phonetic": "/ˈbændwɪdθ/",
+        "example": "Bandwidth affects speed.",
+        "image": "assets/images/bandwidth.jpg",
+        "sound":"assets/sounds/bandwidth.mp3",
+        "level":"C2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is bandwidth?",
+            "options": ["A type of music band", "The speed of an internet connection", "A type of software", "A classroom rule"],
+            "answer": "The speed of an internet connection"
+          }
+
+      },
+      {
+        "word": "interface",
+        "meaning": "giao diện",
+        "phonetic": "/ˈɪntəfeɪs/",
+        "example": "The interface is user-friendly.",
+        "image": "assets/images/interface.jpg",
+        "sound":"assets/sounds/interface.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an interface?",
+            "options": ["A kind of animal", "A place to eat", "A place where two systems meet or connect", "A friend"],
+            "answer": "A place where two systems meet or connect"
+          }
+
+      },
+      {
+        "word": "database",
+        "meaning": "cơ sở dữ liệu",
+        "phonetic": "/ˈdeɪtəbeɪs/",
+        "example": "The database stores information.",
+        "image": "assets/images/database.jpg",
+        "sound":"assets/sounds/database.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a database?",
+            "options": ["A type of computer", "A game system", "A place to store and organize information", "A printer"],
+            "answer": "A place to store and organize information"
+          }
+
+      },
+      {
+        "word": "software",
+        "meaning": "phần mềm",
+        "phonetic": "/ˈsɒftweər/",
+        "example": "Software updates are frequent.",
+        "image": "assets/images/software.jpg",
+        "sound":"assets/sounds/software.mp3",
+        "level":"B1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is software?",
+            "options": ["Programs used on a computer", "School rules", "Sports clothes", "A type of keyboard"],
+            "answer": "Programs used on a computer"
+          }
+
+      },
+      {
+        "word": "hardware",
+        "meaning": "phần cứng",
+        "phonetic": "/ˈhɑːdweər/",
+        "example": "Hardware needs upgrading.",
+        "image": "assets/images/hardware.jpg",
+        "sound":"assets/sounds/hardware.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is hardware?",
+            "options": ["An online game", "Software programs", "A math problem", "Computer parts you can touch"],
+            "answer": "Computer parts you can touch"
+          }
+
+      },
+      {
+        "word": "connectivity",
+        "meaning": "sự kết nối",
+        "phonetic": "/ˌkɒnekˈtɪvɪti/",
+        "example": "Connectivity issues persist.",
+        "image": "assets/images/connectivity.jpg",
+        "sound":"assets/sounds/connectivity.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is connectivity?",
+            "options": ["The way things or people are linked", "A type of electricity", "A kind of fruit", "A dance move"],
+            "answer": "The way things or people are linked"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Health",
+    "meaning": "Sức khỏe",
+    "image": "assets/images/health.jpg",
+    "words": [
+      {
+        "word": "nutrition",
+        "meaning": "dinh dưỡng",
+        
+        "phonetic": "/njuˈtrɪʃn/",
+        "example": "Nutrition affects health.",
+        "image": "assets/images/nutrition.jpg",
+        "sound":"assets/sounds/nutrition.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is nutrition?",
+            "options": ["The study of plants", "The process of eating and using food", "A type of exercise", "A kind of music"],
+            "answer": "The process of eating and using food"
+          }
+
+      },
+      {
+        "word": "immunity",
+        "meaning": "miễn dịch",
+        "phonetic": "/ɪˈmjuːnɪti/",
+        "example": "Immunity protects against diseases.",
+        "image": "assets/images/immunity.jpg",
+        "sound":"assets/sounds/immunity.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is immunity?",
+            "options": ["The ability to resist disease", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "The ability to resist disease"
+          }
+
+      },
+      {
+        "word": "diagnosis",
+        "meaning": "chẩn đoán",
+        "phonetic": "/ˌdaɪəɡˈnəʊsɪs/",
+        "example": "The diagnosis was accurate.",
+        "image": "assets/images/diagnosis.jpg",
+        "sound":"assets/sounds/diagnosis.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a diagnosis?",
+            "options": ["A type of food", "The identification of a disease", "A kind of exercise", "A school subject"],
+            "answer": "The identification of a disease"
+          }
+
+      },
+      {
+        "word": "therapy",
+        "meaning": "liệu pháp",
+        "phonetic": "/ˈθerəpi/",
+        "example": "Therapy helped her recover.",
+        "image": "assets/images/therapy.jpg",
+        "sound":"assets/sounds/therapy.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is therapy?",
+            "options": ["A type of food", "A treatment for health issues", "A kind of exercise", "A school subject"],
+            "answer": "A treatment for health issues"
+          }
+
+      },
+      {
+        "word": "hygiene",
+        "meaning": "vệ sinh",
+        "phonetic": "/ˈhaɪdʒiːn/",
+        "example": "Hygiene prevents infections.",
+        "image": "assets/images/hygiene.jpg",
+        "sound":"assets/sounds/hygiene.mp3",
+        "level":"B1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is hygiene?",
+            "options": ["The practice of keeping clean", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "The practice of keeping clean"
+          }
+
+      },
+      {
+        "word": "epidemic",
+        "meaning": "dịch bệnh",
+        "phonetic": "/ˌepɪˈdemɪk/",
+        "example": "The epidemic spread quickly.",
+        "image": "assets/images/epidemic.jpg",
+        "sound":"assets/sounds/epidemic.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an epidemic?",
+            "options": ["A type of food", "A sudden outbreak of disease", "A kind of exercise", "A school subject"],
+            "answer": "A sudden outbreak of disease"
+          }
+
+      },
+      {
+        "word": "wellness",
+        "meaning": "sức khỏe tổng thể",
+        "phonetic": "/ˈwelnəs/",
+        "example": "Wellness programs are popular.",
+        "image": "assets/images/wellness.jpg",
+        "sound":"assets/sounds/wellness.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is wellness?",
+            "options": ["A type of food", "A state of good health", "A kind of exercise", "A school subject"],
+            "answer": "A state of good health"
+          }
+
+      },
+      {
+        "word": "metabolism",
+        "meaning": "trao đổi chất",
+        "phonetic": "/məˈtæbəlɪzəm/",
+        "example": "Metabolism affects energy.",
+        "image": "assets/images/metabolism.jpg",
+        "sound":"assets/sounds/metabolism.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is metabolism?",
+            "options": ["The process of converting food into energy", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "The process of converting food into energy"
+          }
+
+      },
+      {
+        "word": "vaccine",
+        "meaning": "vắc-xin",
+        "phonetic": "/ˈvæksiːn/",
+        "example": "Vaccines save lives.",
+        "image": "assets/images/vaccine.jpg",
+        "sound":"assets/sounds/vaccine.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz": [
+          {
+            "question": "What is a vaccine?",
+            "options": ["A type of food", "A substance to protect against disease", "A kind of exercise", "A school subject"],
+            "answer": "A substance to protect against disease"
+          }
+        ]
+      },
+      {
+        "word": "pharmacy",
+        "meaning": "dược phẩm",
+        "phonetic": "/ˈfɑːməsi/",
+        "example": "The pharmacy is open.",
+        "image": "assets/images/pharmacy.jpg",
+        "sound":"assets/sounds/pharmacy.mp3",
+        "level":"B1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a pharmacy?",
+            "options": ["A place to buy medicine", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "A place to buy medicine"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Business",
+    "meaning": "Kinh doanh",
+    "image": "assets/images/business.jpg",
+    "words": [
+      {
+        "word": "revenue",
+        "meaning": "doanh thu",
+        "phonetic": "/ˈrevənjuː/",
+        "example": "Revenue increased this quarter.",
+        "image": "assets/images/revenue.jpg",
+        "sound":"assets/sounds/revenue.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is revenue?",
+            "options": ["Money earned by a business", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "Money earned by a business"
+          }
+
+      },
+      {
+        "word": "strategy",
+        "meaning": "chiến lược",
+        "phonetic": "/ˈstrætədʒi/",
+        "example": "The strategy was effective.",
+        "image": "assets/images/strategy.jpg",
+        "sound":"assets/sounds/strategy.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a strategy?",
+            "options": ["A plan to achieve a goal", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "A plan to achieve a goal"
+          }
+
+      },
+      {
+        "word": "investment",
+        "meaning": "đầu tư",
+        "phonetic": "/ɪnˈvestmənt/",
+        "example": "Investment boosted growth.",
+        "image": "assets/images/investment.jpg",
+        "sound":"assets/sounds/investment.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an investment?",
+            "options": ["Putting money into something to make a profit", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "Putting money into something to make a profit"
+          }
+
+      },
+      {
+        "word": "marketing",
+        "meaning": "tiếp thị",
+        "phonetic": "/ˈmɑːkɪtɪŋ/",
+        "example": "Marketing campaigns are costly.",
+        "image": "assets/images/marketing.jpg",
+        "sound":"assets/sounds/marketing.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is marketing?",
+            "options": ["The process of promoting and selling products", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "The process of promoting and selling products"
+          }
+
+      },
+      {
+        "word": "entrepreneur",
+        "meaning": "doanh nhân",
+        "phonetic": "/ˌɒntrəprəˈnɜːr/",
+        "example": "She’s a successful entrepreneur.",
+        "image": "assets/images/entrepreneur.jpg",
+        "sound":"assets/sounds/entrepreneur.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an entrepreneur?",
+            "options": ["A person who starts a business", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "A person who starts a business"
+          }
+
+      },
+      {
+        "word": "logistics",
+        "meaning": "hậu cần",
+        "phonetic": "/ləˈdʒɪstɪks/",
+        "example": "Logistics improved efficiency.",
+        "image": "assets/images/logistics.jpg",
+        "sound":"assets/sounds/logistics.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is logistics?",
+            "options": ["The planning and organization of resources", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "The planning and organization of resources"
+          }
+
+      },
+      {
+        "word": "profit",
+        "meaning": "lợi nhuận",
+        "phonetic": "/ˈprɒfɪt/",
+        "example": "Profits soared this year.",
+        "image": "assets/images/profit.jpg",
+        "sound":"assets/sounds/profit.mp3",
+        "level":"B1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is profit?",
+            "options": ["Money earned after expenses", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "Money earned after expenses"
+          }
+
+      },
+      {
+        "word": "merger",
+        "meaning": "sáp nhập",
+        "phonetic": "/ˈmɜːdʒər/",
+        "example": "The merger was finalized.",
+        "image": "assets/images/merger.jpg",
+        "sound":"assets/sounds/merger.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a merger?",
+            "options": ["The combination of two companies", "A type of food", "A kind of exercise", "A school subject"],
+            "answer": "The combination of two companies"
+          }
+
+      },
+      {
+        "word": "franchise",
+        "meaning": "nhượng quyền",
+        "phonetic": "/ˈfræntʃaɪz/",
+        "example": "He owns a franchise.",
+        "image": "assets/images/franchise.jpg",
+        "sound":"assets/sounds/franchise.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a franchise?",
+            "options": ["A type of food", "A business model allowing others to operate under a brand", "A kind of exercise", "A school subject"],
+            "answer": "A business model allowing others to operate under a brand"
+          }
+
+      },
+      {
+        "word": "bankruptcy",
+        "meaning": "phá sản",
+        "phonetic": "/ˈbæŋkrʌptsi/",
+        "example": "Bankruptcy was avoided.",
+        "image": "assets/images/bankruptcy.jpg",
+        "sound":"assets/sounds/bankruptcy.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is bankruptcy?",
+            "options": ["A type of food", "A legal status of a person or entity that cannot repay debts", "A kind of exercise", "A school subject"],
+            "answer": "A legal status of a person or entity that cannot repay debts"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Culture",
+    "meaning": "Văn hóa",
+    "image": "assets/images/culture.jpg",
+    "words": [
+      {
+        "word": "tradition",
+        "meaning": "truyền thống",
+        "phonetic": "/trəˈdɪʃn/",
+        "example": "Traditions are cherished.",
+        "image": "assets/images/tradition.jpg",
+        "sound":"assets/sounds/tradition.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a tradition?",
+            "options": ["A new idea", "A long-established custom or belief", "A type of food", "A kind of exercise"],
+            "answer": "A long-established custom or belief"
+          }
+
+      },
+      {
+        "word": "heritage",
+        "meaning": "di sản",
+        "phonetic": "/ˈherɪtɪdʒ/",
+        "example": "Heritage sites are protected.",
+        "image": "assets/images/heritage.jpg",
+        "sound":"assets/sounds/heritage.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is heritage?",
+            "options": ["A type of food", "Cultural legacy or inheritance", "A kind of exercise", "A school subject"],
+            "answer": "Cultural legacy or inheritance"
+          }
+
+      },
+      {
+        "word": "diversity",
+        "meaning": "sự đa dạng",
+        "phonetic": "/daɪˈvɜːsɪti/",
+        "example": "Diversity enriches culture.",
+        "image": "assets/images/diversity.jpg",
+        "sound":"assets/sounds/diversity.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is diversity?",
+            "options": ["A type of food", "The state of being diverse", "A kind of exercise", "A school subject"],
+            "answer": "The state of being diverse"
+          }
+
+      },
+      {
+        "word": "festival",
+        "meaning": "lễ hội",
+        "phonetic": "/ˈfestɪvl/",
+        "example": "The festival was vibrant.",
+        "image": "assets/images/festival.jpg",
+        "sound":"assets/sounds/festival.mp3",
+        "level":"B1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a festival?",
+            "options": ["A type of food", "A special event or celebration", "A kind of exercise", "A school subject"],
+            "answer": "A special event or celebration"
+          }
+
+      },
+      {
+        "word": "custom",
+        "meaning": "phong tục",
+        "phonetic": "/ˈkʌstəm/",
+        "example": "Customs vary by region.",
+        "image": "assets/images/custom.jpg",
+        "sound":"assets/sounds/custom.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a custom?",
+            "options": ["A type of food", "A traditional practice or usual way of doing something", "A kind of exercise", "A school subject"],
+            "answer": "A traditional practice or usual way of doing something"
+          }
+
+      },
+      {
+        "word": "ritual",
+        "meaning": "nghi lễ",
+        "phonetic": "/ˈrɪtʃuəl/",
+        "example": "Rituals mark celebrations.",
+        "image": "assets/images/ritual.jpg",
+        "sound":"assets/sounds/ritual.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a ritual?",
+            "options": ["A type of food", "A ceremonial act or series of acts", "A kind of exercise", "A school subject"],
+            "answer": "A ceremonial act or series of acts"
+          }
+
+      },
+      {
+        "word": "folklore",
+        "meaning": "văn hóa dân gian",
+        "phonetic": "/ˈfəʊklɔːr/",
+        "example": "Folklore inspires stories.",
+        "image": "assets/images/folklore.jpg",
+        "sound":"assets/sounds/folklore.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is folklore?",
+            "options": ["A type of food", "The traditional beliefs, customs, and stories of a community", "A kind of exercise", "A school subject"],
+            "answer": "The traditional beliefs, customs, and stories of a community"
+          }
+
+      },
+      {
+        "word": "identity",
+        "meaning": "bản sắc",
+        "phonetic": "/aɪˈdentɪti/",
+        "example": "Identity shapes communities.",
+        "image": "assets/images/identity.jpg",
+        "sound":"assets/sounds/identity.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is identity?",
+            "options": ["A type of food", "The characteristics determining who or what a person or thing is", "A kind of exercise", "A school subject"],
+            "answer": "The characteristics determining who or what a person or thing is"
+          }
+
+      },
+      {
+        "word": "mythology",
+        "meaning": "thần thoại",
+        "phonetic": "/mɪˈθɒlədʒi/",
+        "example": "Mythology influences art.",
+        "image": "assets/images/mythology.jpg",
+        "sound":"assets/sounds/mythology.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is mythology?",
+            "options": ["A type of food", "A collection of myths, especially one belonging to a particular religious or cultural tradition", "A kind of exercise", "A school subject"],
+            "answer": "A collection of myths, especially one belonging to a particular religious or cultural tradition"
+          }
+
+      },
+      {
+        "word": "artifact",
+        "meaning": "hiện vật",
+        "phonetic": "/ˈɑːtɪfækt/",
+        "example": "Artifacts reveal history.",
+        "image": "assets/images/artifact.jpg",
+        "sound":"assets/sounds/artifact.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an artifact?",
+            "options": ["A type of food", "An object made by a human being, typically an item of cultural or historical interest", "A kind of exercise", "A school subject"],
+            "answer": "An object made by a human being, typically an item of cultural or historical interest"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Science",
+    "meaning": "khoa học",
+    "image": "assets/images/science.jpg",
+    "words": [
+      {
+        "word": "hypothesis",
+        "meaning": "giả thuyết",
+        "phonetic": "/haɪˈpɒθəsɪs/",
+        "example": "The hypothesis was tested.",
+        "image": "assets/images/hypothesis.jpg",
+        "sound":"assets/sounds/hypothesis.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a hypothesis?",
+            "options": ["A type of food", "A proposed explanation for a phenomenon", "A kind of exercise", "A school subject"],
+            "answer": "A proposed explanation for a phenomenon"
+          }
+
+      },
+      {
+        "word": "experiment",
+        "meaning": "thí nghiệm",
+        "phonetic": "/ɪkˈsperɪmənt/",
+        "example": "The experiment succeeded.",
+        "image": "assets/images/experiment.jpg",
+        "sound":"assets/sounds/experiment.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an experiment?",
+            "options": ["A type of food", "A scientific procedure undertaken to make a discovery", "A kind of exercise", "A school subject"],
+            "answer": "A scientific procedure undertaken to make a discovery"
+          }
+
+      },
+      {
+        "word": "variable",
+        "meaning": "biến số",
+        "phonetic": "/ˈveəriəbl/",
+        "example": "Variables were controlled.",
+        "image": "assets/images/variable.jpg",
+        "sound":"assets/sounds/variable.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a variable?",
+            "options": ["A type of food", "An element, feature, or factor that is liable to vary or change", "A kind of exercise", "A school subject"],
+            "answer": "An element, feature, or factor that is liable to vary or change"
+          }
+
+      },
+      {
+        "word": "theory",
+        "meaning": "lý thuyết",
+        "phonetic": "/ˈθɪəri/",
+        "example": "The theory was proven.",
+        "image": "assets/images/theory.jpg",
+        "sound":"assets/sounds/theory.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a theory?",
+            "options": ["A type of food", "A supposition or a system of ideas intended to explain something", "A kind of exercise", "A school subject"],
+            "answer": "A supposition or a system of ideas intended to explain something"
+          }
+
+      },
+      {
+        "word": "observation",
+        "meaning": "sự quan sát",
+        "phonetic": "/ˌɒbzəˈveɪʃn/",
+        "example": "Observation led to discovery.",
+        "image": "assets/images/observation.jpg",
+        "sound":"assets/sounds/observation.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is observation?",
+            "options": ["A type of food", "The action or process of observing something or someone carefully", "A kind of exercise", "A school subject"],
+            "answer": "The action or process of observing something or someone carefully"
+          }
+
+      },
+      {
+        "word": "analysis",
+        "meaning": "sự phân tích",
+        "phonetic": "/əˈnæləsɪs/",
+        "example": "Analysis revealed patterns.",
+        "image": "assets/images/analysis.jpg",
+        "sound":"assets/sounds/analysis.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is analysis?",
+            "options": ["A type of food", "The process of examining something in detail", "A kind of exercise", "A school subject"],
+            "answer": "The process of examining something in detail"
+          }
+
+      },
+      {
+        "word": "research",
+        "meaning": "nghiên cứu",
+        "phonetic": "/rɪˈsɜːtʃ/",
+        "example": "Research drives innovation.",
+        "image": "assets/images/research.jpg",
+        "sound":"assets/sounds/research.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is research?",
+            "options": ["A type of food", "The systematic investigation into and study of materials and sources", "A kind of exercise", "A school subject"],
+            "answer": "The systematic investigation into and study of materials and sources"
+          }
+
+      },
+      {
+        "word": "evidence",
+        "meaning": "bằng chứng",
+        "phonetic": "/ˈevɪdəns/",
+        "example": "Evidence supports claims.",
+        "image": "assets/images/evidence.jpg",
+        "sound":"assets/sounds/evidence.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is evidence?",
+            "options": ["A type of food", "The available body of facts or information indicating whether a belief or proposition is true", "A kind of exercise", "A school subject"],
+            "answer": "The available body of facts or information indicating whether a belief or proposition is true"
+          }
+
+      },
+      {
+        "word": "quantum",
+        "meaning": "lượng tử",
+        "phonetic": "/ˈkwɒntəm/",
+        "example": "Quantum physics is complex.",
+        "image": "assets/images/quantum.jpg",
+        "sound":"assets/sounds/quantum.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is quantum?",
+            "options": ["A type of food", "The smallest amount of a physical quantity", "A kind of exercise", "A school subject"],
+            "answer": "The smallest amount of a physical quantity"
+          }
+
+      },
+      {
+        "word": "gravity",
+        "meaning": "trọng lực",
+        "phonetic": "/ˈɡrævɪti/",
+        "example": "Gravity affects motion.",
+        "image": "assets/images/gravity.jpg",
+        "sound":"assets/sounds/gravity.mp3",
+        "level":"C1",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is gravity?",
+            "options": ["A type of food", "The force that attracts a body toward the center of the earth", "A kind of exercise", "A school subject"],
+            "answer": "The force that attracts a body toward the center of the earth"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Travel",
+    "meaning": "du lịch",
+    "image": "assets/images/travel.jpg",
+    "words": [
+      {
+        "word": "itinerary",
+        "meaning": "lịch trình",
+        "phonetic": "/aɪˈtɪnərəri/",
+        "example": "The itinerary was packed.",
+        "image": "assets/images/itinerary.jpg",
+        "sound":"assets/sounds/itinerary.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an itinerary?",
+            "options": ["A type of food", "A planned route or journey", "A kind of exercise", "A school subject"],
+            "answer": "A planned route or journey"
+          }
+
+      },
+      {
+        "word": "destination",
+        "meaning": "điểm đến",
+        "phonetic": "/ˌdestɪˈneɪʃn/",
+        "example": "The destination was stunning.",
+        "image": "assets/images/destination.jpg",
+        "sound":"assets/sounds/destination.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a destination?",
+            "options": ["A type of food", "The place to which someone or something is going or being sent", "A kind of exercise", "A school subject"],
+            "answer": "The place to which someone or something is going or being sent"
+          }
+
+      },
+      {
+        "word": "accommodation",
+        "meaning": "chỗ ở",
+        "phonetic": "/əˌkɒməˈdeɪʃn/",
+        "example": "Accommodation was comfortable.",
+        "image": "assets/images/accommodation.jpg",
+        "sound":"assets/sounds/accommodation.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is accommodation?",
+            "options": ["A type of food", "A room, group of rooms, or building in which someone may live or stay", "A kind of exercise", "A school subject"],
+            "answer": "A room, group of rooms, or building in which someone may live or stay"
+          }
+
+      },
+      {
+        "word": "visa",
+        "meaning": "thị thực",
+        "phonetic": "/ˈviːzə/",
+        "example": "She applied for a visa.",
+        "image": "assets/images/visa.jpg",
+        "sound":"assets/sounds/visa.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a visa?",
+            "options": ["A type of food", "An official authorization to enter a foreign country", "A kind of exercise", "A school subject"],
+            "answer": "An official authorization to enter a foreign country"
+          }
+
+      },
+      {
+        "word": "excursion",
+        "meaning": "chuyến tham quan",
+        "phonetic": "/ɪkˈskɜːʃn/",
+        "example": "The excursion was fun.",
+        "image": "assets/images/excursion.jpg",
+        "sound":"assets/sounds/excursion.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is an excursion?",
+            "options": ["A type of food", "A short journey or trip", "A kind of exercise", "A school subject"],
+            "answer": "A short journey or trip"
+          }
+
+      },
+      {
+        "word": "navigation",
+        "meaning": "điều hướng",
+        "phonetic": "/ˌnævɪˈɡeɪʃn/",
+        "example": "Navigation apps are helpful.",
+        "image": "assets/images/navigation.jpg",
+        "sound":"assets/sounds/navigation.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is navigation?",
+            "options": ["A type of food", "The process of monitoring and controlling the movement of a vehicle", "A kind of exercise", "A school subject"],
+            "answer": "The process of monitoring and controlling the movement of a vehicle"
+          }
+
+      },
+      {
+        "word": "tourism",
+        "meaning": "du lịch",
+        "phonetic": "/ˈtʊərɪzəm/",
+        "example": "Tourism boosts economy.",
+        "image": "assets/images/tourism.jpg",
+        "sound":"assets/sounds/tourism.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is tourism?",
+            "options": ["A type of food", "The commercial organization and operation of vacations and visits to places of interest", "A kind of exercise", "A school subject"],
+            "answer": "The commercial organization and operation of vacations and visits to places of interest"
+          }
+
+      },
+      {
+        "word": "landmark",
+        "meaning": "địa danh",
+        "phonetic": "/ˈlændmɑːk/",
+        "example": "The landmark was iconic.",
+        "image": "assets/images/landmark.jpg",
+        "sound":"assets/sounds/landmark.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a landmark?",
+            "options": ["A type of food", "A recognizable natural or artificial feature", "A kind of exercise", "A school subject"],
+            "answer": "A recognizable natural or artificial feature"
+          }
+
+      },
+      {
+        "word": "souvenir",
+        "meaning": "đồ lưu niệm",
+        "phonetic": "/ˌsuːvəˈnɪər/",
+        "example": "She bought a souvenir.",
+        "image": "assets/images/souvenir.jpg",
+        "sound":"assets/sounds/souvenir.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a souvenir?",
+            "options": ["A type of food", "A thing that is kept as a reminder of a person, place, or event", "A kind of exercise", "A school subject"],
+            "answer": "A thing that is kept as a reminder of a person, place, or event"
+          }
+
+      },
+      {
+        "word": "backpacker",
+        "meaning": "người du lịch bụi",
+        "phonetic": "/ˈbækpækər/",
+        "example": "Backpackers explore freely.",
+        "image": "assets/images/backpacker.jpg",
+        "sound":"assets/sounds/backpacker.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a backpacker?",
+            "options": ["A type of food", "A person who travels with a backpack", "A kind of exercise", "A school subject"],
+            "answer": "A person who travels with a backpack"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Society",
+    "meaning": "Xã hội",
+    "image": "assets/images/society.jpg",
+    "words": [
+      {
+        "word": "equality",
+        "meaning": "bình đẳng",
+        "phonetic": "/ɪˈkwɒlɪti/",
+        "example": "Equality is a right.",
+        "image": "assets/images/equality.jpg",
+        "sound":"assets/sounds/equality.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is equality?",
+            "options": ["A type of food", "The state of being equal, especially in status, rights, or opportunities", "A kind of exercise", "A school subject"],
+            "answer": "The state of being equal, especially in status, rights, or opportunities"
+          }
+
+      },
+      {
+        "word": "democracy",
+        "meaning": "dân chủ",
+        "phonetic": "/dɪˈmɒkrəsi/",
+        "example": "Democracy empowers citizens.",
+        "image": "assets/images/democracy.jpg",
+        "sound":"assets/sounds/democracy.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is democracy?",
+            "options": ["A type of food", "A system of government by the whole population", "A kind of exercise", "A school subject"],
+            "answer": "A system of government by the whole population"
+          }
+
+      },
+      {
+        "word": "justice",
+        "meaning": "công lý",
+        "phonetic": "/ˈdʒʌstɪs/",
+        "example": "Justice was served.",
+        "image": "assets/images/justice.jpg",
+        "sound":"assets/sounds/justice.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is justice?",
+            "options": ["A type of food", "The quality of being just, impartial, or fair", "A kind of exercise", "A school subject"],
+            "answer": "The quality of being just, impartial, or fair"
+          }
+
+      },
+      {
+        "word": "community",
+        "meaning": "cộng đồng",
+        "phonetic": "/kəˈmjuːnɪti/",
+        "example": "The community is supportive.",
+        "image": "assets/images/community.jpg",
+        "sound":"assets/sounds/community.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a community?",
+            "options": ["A type of food", "A group of people living in the same place or having a particular characteristic in common", "A kind of exercise", "A school subject"],
+            "answer": "A group of people living in the same place or having a particular characteristic in common"
+          }
+
+      },
+      {
+        "word": "poverty",
+        "meaning": "nghèo đói",
+        "phonetic": "/ˈpɒvəti/",
+        "example": "Poverty affects millions.",
+        "image": "assets/images/poverty.jpg",
+        "sound":"assets/sounds/poverty.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is poverty?",
+            "options": ["A type of food", "The state of being extremely poor", "A kind of exercise", "A school subject"],
+            "answer": "The state of being extremely poor"
+          }
+
+      },
+      {
+        "word": "ethics",
+        "meaning": "đạo đức",
+        "phonetic": "/ˈeθɪks/",
+        "example": "Ethics guide decisions.",
+        "image": "assets/images/ethics.jpg",
+        "sound":"assets/sounds/ethics.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What are ethics?",
+            "options": ["A type of food", "Moral principles that govern a person's behavior", "A kind of exercise", "A school subject"],
+            "answer": "Moral principles that govern a person's behavior"
+          }
+
+      },
+      {
+        "word": "migration",
+        "meaning": "di cư",
+        "phonetic": "/maɪˈɡreɪʃn/",
+        "example": "Migration shapes societies.",
+        "image": "assets/images/migration.jpg",
+        "sound":"assets/sounds/migration.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is migration?",
+            "options": ["A type of food", "The movement of people from one place to another", "A kind of exercise", "A school subject"],
+            "answer": "The movement of people from one place to another"
+          }
+
+      },
+      {
+        "word": "globalization",
+        "meaning": "toàn cầu hóa",
+        "phonetic": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+        "example": "Globalization connects markets.",
+        "image": "assets/images/globalization.jpg",
+        "sound":"assets/sounds/globalization.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is globalization?",
+            "options": ["A type of food", "The process by which businesses develop international influence", "A kind of exercise", "A school subject"],
+            "answer": "The process by which businesses develop international influence"
+          }
+
+      },
+      {
+        "word": "volunteer",
+        "meaning": "tình nguyện viên",
+        "phonetic": "/ˌvɒlənˈtɪər/",
+        "example": "Volunteers help communities.",
+        "image": "assets/images/volunteer.jpg",
+        "sound":"assets/sounds/volunteer.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a volunteer?",
+            "options": ["A type of food", "A person who offers to do something without pay", "A kind of exercise", "A school subject"],
+            "answer": "A person who offers to do something without pay"
+          }
+
+      },
+      {
+        "word": "activism",
+        "meaning": "chủ nghĩa hoạt động",
+        "phonetic": "/ˈæktɪvɪzəm/",
+        "example": "Activism drives change.",
+        "image": "assets/images/activism.jpg",
+        "sound":"assets/sounds/activism.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is activism?",
+            "options": ["A type of food", "The policy or action of using vigorous campaigning to bring about political or social change", "A kind of exercise", "A school subject"],
+            "answer": "The policy or action of using vigorous campaigning to bring about political or social change"
+          }
+
+      }
+    ]
+  },
+  {
+    "topic": "Economy",
+    "meaning": "Kinh tế",
+    "image": "assets/images/economy.jpg",
+    "words": [
+      {
+        "word": "inflation",
+        "meaning": "lạm phát",
+        "phonetic": "/ɪnˈfleɪʃn/",
+        "example": "Inflation affects prices.",
+        "image": "assets/images/inflation.jpg",
+        "sound":"assets/sounds/inflation.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is inflation?",
+            "options": ["A type of food", "The rate at which the general level of prices for goods and services is rising", "A kind of exercise", "A school subject"],
+            "answer": "The rate at which the general level of prices for goods and services is rising"
+          }
+
+      },
+      {
+        "word": "recession",
+        "meaning": "suy thoái",
+        "phonetic": "/rɪˈseʃn/",
+        "example": "The recession impacted jobs.",
+        "image": "assets/images/recession.jpg",
+        "sound":"assets/sounds/recession.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a recession?",
+            "options": ["A type of food", "A period of temporary economic decline", "A kind of exercise", "A school subject"],
+            "answer": "A period of temporary economic decline"
+          }
+
+      },
+      {
+        "word": "subsidy",
+        "meaning": "trợ cấp",
+        "phonetic": "/ˈsʌbsɪdi/",
+        "example": "Subsidies support farmers.",
+        "image": "assets/images/subsidy.jpg",
+        "sound":"assets/sounds/subsidy.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a subsidy?",
+            "options": ["A type of food", "Financial assistance granted by the government", "A kind of exercise", "A school subject"],
+            "answer": "Financial assistance granted by the government"
+          }
+
+      },
+      {
+        "word": "trade",
+        "meaning": "thương mại",
+        "phonetic": "/treɪd/",
+        "example": "Trade boosts economies.",
+        "image": "assets/images/trade.jpg",
+        "sound":"assets/sounds/trade.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is trade?",
+            "options": ["A type of food", "The action of buying and selling goods and services", "A kind of exercise", "A school subject"],
+            "answer": "The action of buying and selling goods and services"
+          }
+
+      },
+      {
+        "word": "currency",
+        "meaning": "tiền tệ",
+        "phonetic": "/ˈkʌrənsi/",
+        "example": "Currency values fluctuate.",
+        "image": "assets/images/currency.jpg",
+        "sound":"assets/sounds/currency.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is currency?",
+            "options": ["A type of food", "A system of money in general use in a particular country", "A kind of exercise", "A school subject"],
+            "answer": "A system of money in general use in a particular country"
+          }
+
+      },
+      {
+        "word": "deficit",
+        "meaning": "thâm hụt",
+        "phonetic": "/ˈdefɪsɪt/",
+        "example": "The deficit is concerning.",
+        "image": "assets/images/deficit.jpg",
+        "sound":"assets/sounds/deficit.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a deficit?",
+            "options": ["A type of food", "The amount by which something, especially a sum of money, is too small", "A kind of exercise", "A school subject"],
+            "answer": "The amount by which something, especially a sum of money, is too small"
+          }
+
+      },
+      {
+        "word": "monopoly",
+        "meaning": "độc quyền",
+        "phonetic": "/məˈnɒpəli/",
+        "example": "Monopolies limit competition.",
+        "image": "assets/images/monopoly.jpg",
+        "sound":"assets/sounds/monopoly.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a monopoly?",
+            "options": ["A type of food", "The exclusive possession or control of the supply of or trade in a commodity or service", "A kind of exercise", "A school subject"],
+            "answer": "The exclusive possession or control of the supply of or trade in a commodity or service"
+          }
+
+      },
+      {
+        "word": "commodity",
+        "meaning": "hàng hóa",
+        "phonetic": "/kəˈmɒdɪti/",
+        "example": "Commodities drive markets.",
+        "image": "assets/images/commodity.jpg",
+        "sound":"assets/sounds/commodity.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a commodity?",
+            "options": ["A type of food", "A raw material or primary agricultural product that can be bought and sold", "A kind of exercise", "A school subject"],
+            "answer": "A raw material or primary agricultural product that can be bought and sold"
+          }
+
+      },
+      {
+        "word": "tariff",
+        "meaning": "thuế quan",
+        "phonetic": "/ˈtærɪf/",
+        "example": "Tariffs affect imports.",
+        "image": "assets/images/tariff.jpg",
+        "sound":"assets/sounds/tariff.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is a tariff?",
+            "options": ["A type of food", "A tax imposed on imported goods", "A kind of exercise", "A school subject"],
+            "answer": "A tax imposed on imported goods"
+          }
+
+      },
+      {
+        "word": "capital",
+        "meaning": "vốn",
+        "phonetic": "/ˈkæpɪtl/",
+        "example": "Capital fuels businesses.",
+        "image": "assets/images/capital.jpg",
+        "sound":"assets/sounds/capital.mp3",
+        "level":"B2",
+        "wordType": "noun",
+        "quiz":
+          {
+            "question": "What is capital?",
+            "options": ["A type of food", "A kind of exercise", "Wealth in the form of money or assets", "A school subject"],
+            "answer": "Wealth in the form of money or assets"
+          }
+
+      }
+    ]
+  }
+]
+
+
